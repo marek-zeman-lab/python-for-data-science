@@ -13,3 +13,4 @@ pydantic
 sqlalchemy
 scikit-learn
 numpy
+ipympl
